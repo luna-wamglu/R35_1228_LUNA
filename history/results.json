@@ -1,0 +1,136 @@
+{
+  "Ex": {
+    "full": 16.07272836053356,
+    "illuminated": 16.101029568109933,
+    "amplitude": 11.170519142301618,
+    "phase_rms_deg": 6.869748031309877,
+    "over30_pct": 13.410373555495832,
+    "student": 16.10171220284464,
+    "s64r": 12.437136151051213,
+    "Ey_over_Ex_pct": 31.44421047160514,
+    "Ey_relative_pct": 35.26086704432047
+  },
+  "regions": [
+    {
+      "region": "full",
+      "cells": 3721,
+      "relative_Ex_pct": 16.07272836053356,
+      "error_energy_share_pct": 100.00000000000001,
+      "median_cell_pct": 15.476818793096204
+    },
+    {
+      "region": "center25",
+      "cells": 625,
+      "relative_Ex_pct": 19.168173152197944,
+      "error_energy_share_pct": 17.997905416094248,
+      "median_cell_pct": 18.39451733577151
+    },
+    {
+      "region": "inner51",
+      "cells": 2601,
+      "relative_Ex_pct": 16.84637532068441,
+      "error_energy_share_pct": 71.9742038877793,
+      "median_cell_pct": 16.091676711043284
+    },
+    {
+      "region": "edge5",
+      "cells": 1120,
+      "relative_Ex_pct": 14.489578069444276,
+      "error_energy_share_pct": 28.02579611222071,
+      "median_cell_pct": 14.10495558478932
+    },
+    {
+      "region": "0_40deg",
+      "cells": 685,
+      "relative_Ex_pct": 9.423206806065219,
+      "error_energy_share_pct": 10.74933095406762,
+      "median_cell_pct": 8.238488298293019
+    },
+    {
+      "region": "40_50deg",
+      "cells": 947,
+      "relative_Ex_pct": 14.486847949622595,
+      "error_energy_share_pct": 24.596945926028557,
+      "median_cell_pct": 13.772632898856637
+    },
+    {
+      "region": "50_60deg",
+      "cells": 1341,
+      "relative_Ex_pct": 20.544716543762387,
+      "error_energy_share_pct": 43.38978392397654,
+      "median_cell_pct": 19.561550548220588
+    },
+    {
+      "region": "60_90deg",
+      "cells": 748,
+      "relative_Ex_pct": 21.490326031627312,
+      "error_energy_share_pct": 21.263939195927293,
+      "median_cell_pct": 20.61404438753063
+    }
+  ],
+  "focus": {
+    "model": {
+      "x_um": 19.053959361456133,
+      "y_um": 3.2152200084377143e-11,
+      "angle_deg": 49.979131689111455,
+      "dist_to_design_um": 0.01409812005122646,
+      "Ix_FWHM_um": 1.8618702445648434,
+      "Iy_FWHM_um": 0.8954346871155361,
+      "peak_grid": 204.5686652286798,
+      "x_grid_um": 19.060799999999997,
+      "y_grid_um": 0.0,
+      "axis_I": 0.02315531662540443,
+      "check_abs_max": 9.031664305325648e-14
+    },
+    "reference": {
+      "x_um": 19.045936985739356,
+      "y_um": -2.0219446004113797e-13,
+      "angle_deg": 49.967248725521095,
+      "dist_to_design_um": 0.02212049576800368,
+      "Ix_FWHM_um": 1.8692074194720822,
+      "Iy_FWHM_um": 0.8953399175140581,
+      "peak_grid": 207.0041778675872,
+      "x_grid_um": 19.060799999999997,
+      "y_grid_um": 0.0,
+      "axis_I": 0.10750639374318638,
+      "check_abs_max": 9.047623761304635e-14
+    },
+    "peak_rel_signed_pct": -1.176552407780529,
+    "dist_um": 0.00802237571677722,
+    "angle_abs_diff_deg": 0.011882963590359452,
+    "I_roi_rel_pct": 1.6622050442656133,
+    "I_full_rel_pct": 1.754719960170315,
+    "s64r": {
+      "x_um": 19.045596617545257,
+      "y_um": 4.398751040887682e-12,
+      "angle_deg": 49.96674443300046,
+      "dist_to_design_um": 0.02246086396210245,
+      "Ix_FWHM_um": 1.874168680324824,
+      "Iy_FWHM_um": 0.8933424069821991,
+      "peak_grid": 203.98270152272727,
+      "x_grid_um": 19.060799999999997,
+      "y_grid_um": 0.0,
+      "axis_I": 0.0470038510574599,
+      "check_abs_max": 9.032755618490671e-14,
+      "peak_rel_signed_pct": -1.459620948709861,
+      "dist_um": 0.00034036819409877245,
+      "I_roi_rel_pct": 1.5211175819574956
+    }
+  },
+  "simulation": {
+    "grid": [
+      1794,
+      1794,
+      157
+    ],
+    "wavelength_nm": 1061.8,
+    "dx_nm": 14.9285714285714,
+    "end_fs": 925.1292000000001,
+    "max_fs": 6000.0,
+    "status": 2,
+    "stop": 8.94908e-08,
+    "source_phase_rad": -2.8252379368543514,
+    "source_abs": 1.0,
+    "geometry_sha256": "4617a7138e85fe6ad2b757f58a1448e2a39d923825420c4311b040696fea957e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "OA50_F16_61_L1061P8",
+  "grid": 61,
+  "pitch_nm": 418,
+  "height_nm": 508,
+  "side_um": 25.497999999999998,
+  "wavelength_nm": 1061.8000000000002,
+  "lut_wavelength_nm": 1062,
+  "post_count": 3721,
+  "x_focus_um": 19.06805748150736,
+  "y_focus_um": 0.0,
+  "z_above_top_um": 16.0,
+  "axis_angle_deg": 50.0,
+  "local_theta_deg": [
+    22.195635993813827,
+    64.80193963105292
+  ],
+  "gauss_waist_um": 86.0,
+  "width_range_nm": [
+    90,
+    285
+  ],
+  "min_gap_nm": 133.5,
+  "phase_lut_rms_deg": 0.8186036013194176,
+  "gds_layer": "1:0",
+  "gds_unit_nm": 1000,
+  "gds_precision_nm": 0.5,
+  "gds_readback_mismatch": 0,
+  "geometry_sha256": "4617a7138e85fe6ad2b757f58a1448e2a39d923825420c4311b040696fea957e",
+  "gds_sha256": "209abbd2f330160a99207405c6b77ba9e20453187699d54152578f447242b137",
+  "lut_sha256": "ddccc3684e2b1908c991832513f2922ac636806bbc963d890ef67ec5111bb236"
+}
