@@ -1,9 +1,5 @@
 # R35_1228_LUNA
 
-高偏转离轴透镜近场预测，波长 1061.8 nm，输出柱顶上方 532 nm 的 Ex、Ey 复场。
-
-[最优模型权重](models/plain/model.pt) · [推理脚本](angle.py) · [完整报告](报告.md) · [逐片指标](results/summary.csv)
-
 
 ## 版本来源
 
